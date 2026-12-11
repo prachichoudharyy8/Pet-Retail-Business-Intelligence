@@ -74,5 +74,18 @@ Some source records have missing customer IDs and product size information. Thes
 - Dashboard screenshots
 - Project documentation
 
-## Author
-Independent Data Analytics Portfolio Project
+---
+
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](./01_Executive_Overview.png)
+
+### 2. Customer Analytics
+![Customer Analytics](./02_Customer_Analytics.png)
+
+### 3. Product Analytics
+![Product Analytics](./03_Product_Analytics.png)
+
+### 4. Business Insights & Recommendations
+![Business Insights](./04_Business_Insights_%26_Recommendations.png)
